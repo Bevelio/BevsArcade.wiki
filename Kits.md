@@ -3,8 +3,9 @@ Kits are a set of items, weapons and abilities given to a player. simply put, it
 
 ## How to create a basic kit
 
+
 ```
-YML
+# this is inside the file kits.yml
 Kits:
   example: #Id Name, this is what the plugin sees (Used in permissions)
     DisplayName: 'Example'
