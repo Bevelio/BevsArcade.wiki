@@ -1,4 +1,4 @@
-# Kits
+
 Kits are a set of items, weapons and abilities given to a player. simply put, it's a name to a group of properties that you want to apply to a player.
 
 ## How to create a basic kit
