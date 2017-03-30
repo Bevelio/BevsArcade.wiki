@@ -17,5 +17,5 @@ The kit above is called 'example' with a display name (The name player will only
 
 
 Notes:
-      * the user will never see the id name 
-      * To learn more about items configs go to the [BevsArcade Item Config Wiki](https://github.com/Bevelio/BevsArcade/wiki/Items)
+* the user will never see the id name 
+* To learn more about items configs go to the [BevsArcade Item Config Wiki](https://github.com/Bevelio/BevsArcade/wiki/Items)
