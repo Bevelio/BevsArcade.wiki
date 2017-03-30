@@ -15,4 +15,7 @@ Kits:
 ```
 The kit above is called 'example' with a display name (The name player will only see) 'Example' with the icon of the kit being a cookie and when this kit is applied to the player they get one cookie in their first hot bar slot
 
-Note: the user will never see the id name
+
+Notes: 
+      - the user will never see the id name 
+      - To learn more about items configs go to the [BevsArcade Item Config Wiki](https://github.com/Bevelio/BevsArcade/wiki/Items)
