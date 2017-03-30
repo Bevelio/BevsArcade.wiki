@@ -3,12 +3,15 @@ Kits are a set of items, weapons and abilities given to a player. simply put, it
 
 ## How to create a basic kit
 
-`Kits:
+'''
+YML
+Kits:
   example: #Id Name, this is what the plugin sees (Used in permissions)
     DisplayName: 'Example'
     Icon: COOKIE 0 1
     Slots:
-      '0': COOKIE 0 1`
+      '0': COOKIE 0 1
+'''
 The kit above is called 'example' with a display name (The name player will only see) 'Example' with the icon of the kit being a cookie and when this kit is applied to the player they get one cookie in their first hot bar slot
 
 Note: the user will never see the id name
